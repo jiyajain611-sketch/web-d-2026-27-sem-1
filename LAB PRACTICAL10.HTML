@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive E-commerce Navbar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: black;
+            padding: 15px;
+            color: white;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .buttons a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        #menu {
+            display: none;
+        }
+
+        .icon {
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .icon {
+                display: block;
+            }
+
+            .links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+            }
+
+            #menu:checked ~ .links {
+                display: flex;
+            }
+
+            .buttons {
+                width: 100%;
+                padding-top: 15px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">ShopEase</div>
+
+        <label for="menu" class="icon">&#9776;</label>
+        <input type="checkbox" id="menu">
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Offers</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="buttons">
+            <a href="#">Cart</a>
+            <a href="#">Login</a>
+        </div>
+
+    </nav>
+
+    <h2 align="center">Welcome to ShopEase</h2>
+
+    <p align="center">
+        Shop your favourite products online.
+    </p>
+
+</body>
+</html>
