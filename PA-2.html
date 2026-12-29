@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PA -2</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 50px;
+}
+.box {
+    background-color: white;
+    color: black;
+    width: 200px;
+    padding: 25px;
+    border: 2px solid black;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.box {
+    background-color: white;
+    width: 200px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.middle {
+    background-color: blue;
+    color: white;
+    padding: 45px 25px;
+    transform: scale(1.1);
+}
+@media screen and (max-width: 600px) {
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box {
+        width: 80%;
+    }
+
+    .middle {
+        transform: none;
+    }
+}
+
+    </style>
+</head>
+<body>
+
+<h1>PA -2</h1>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Basic</h2>
+        <h1>Rs 0</h1>
+        <p>1 Product</p>
+    </div>
+
+    <div class="box middle">
+        <h2>Standard</h2>
+        <h1>Rs 499</h1>
+        <p>10 Products</p>
+        <p>Email Support</p>
+    </div>
+
+    <div class="box">
+        <h2>Team</h2>
+        <h1>Rs 999</h1>
+        <p>Unlimited Products</p>
+    </div>
+
+</div>
+
+</body>
+</html>
